@@ -1,0 +1,3 @@
+interface:
+  display_name: "Review Ticket"
+  short_description: "Review a ticket's changes on Spec, Standards and Correctness"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Orchestrate Ticket"
+  short_description: "Take a Linear ticket to a reviewed pull request"
+policy:
+  allow_implicit_invocation: false
